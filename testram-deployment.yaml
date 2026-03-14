@@ -19,4 +19,4 @@ spec:
           name: synergychat-testram
           resources:
             limits:
-              ram: 256Mi
+              memory: 256Mi
